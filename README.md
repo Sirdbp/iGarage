@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="igarage-logo.gif" alt="iGARAGE" width="640">
+</p>
+
 # iGARAGE
 
 Launcher para la pantalla del carro (Android). Este repositorio es el punto público de descarga: aquí se publican los APK de cada versión. El código fuente vive en un repositorio privado.
