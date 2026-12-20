@@ -18,7 +18,7 @@
 
 # iGARAGE
 
-Launcher para la pantalla del carro (Android). Este repositorio es el punto público de descarga: aquí se publican los APK de cada versión. El código fuente vive en un repositorio privado.
+Launcher para la pantalla del carro (Android). Aquí están el código fuente completo y los APK de cada versión (sección **Releases**).
 
 ## ✨ Qué trae
 
@@ -41,7 +41,7 @@ Dispositivo principal: Xiaomi Pad 5 (2560×1600, Android 11). La interfaz se ada
 
 ## 🔄 Actualizaciones
 
-La app consulta el archivo [`update.json`](update.json) de este repositorio para saber si hay una versión nueva: trae el número de versión, las notas del cambio y el enlace directo al APK.
+La app consulta el Release `apk` de este repositorio (y, si no lo alcanza, el archivo [`update.json`](update.json)) para saber si hay una versión nueva, la descarga de aquí y comprueba la firma antes de instalarla.
 
 ## ❓ Preguntas frecuentes
 
@@ -55,4 +55,4 @@ Ver [PRIVACY.md](PRIVACY.md).
 
 ## 📄 Licencia y créditos
 
-iGARAGE está basado en [StradaOS](https://github.com/lordnordic-debug/StradaOS), un proyecto con licencia GPL-3.0. Si algún día se distribuye, hay que cumplir la GPL (entregar el código fuente correspondiente).
+iGARAGE está basado en [StradaOS](https://github.com/lordnordic-debug/StradaOS), un proyecto con licencia GPL-3.0. Por eso iGARAGE también es GPL-3.0 y su código fuente está en este repositorio.

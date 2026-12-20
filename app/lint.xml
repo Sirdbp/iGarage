@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- iGARAGE: excepciones de Android Lint, cada una con su razón. -->
+<lint>
+    <!--
+      BLUETOOTH_CONNECT y BLUETOOTH_SCAN son permisos de Android 12 (API 31) que solo cuentan para apps con
+      targetSdk 31 o más. iGARAGE usa targetSdk 28: en Android 12+ Android le sigue aplicando BLUETOOTH y
+      BLUETOOTH_ADMIN, que se dan al instalar (están en el manifiesto). Si algún día se sube el targetSdk a 31+,
+      QUITAR esta excepción: habrá que declarar y pedir esos permisos antes de cada llamada de Bluetooth.
+    -->
+    <issue id="MissingPermission">
+        <ignore regexp="android\.permission\.BLUETOOTH_(CONNECT|SCAN)" />
+    </issue>
+</lint>

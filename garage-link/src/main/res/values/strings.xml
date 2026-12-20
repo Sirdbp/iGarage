@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iGarage Connect</string>
+    <string name="touch_description">iGarage Connect hace en este celular los toques que haces en la pantalla de iGARAGE en el carro. No lee lo que hay en tu pantalla.</string>
+</resources>

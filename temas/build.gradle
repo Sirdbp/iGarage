@@ -1,0 +1,57 @@
+plugins {
+    id 'com.android.application'
+}
+
+// iGarage Studio: app aparte para diseñar temas de iGARAGE. Firmada con la misma llave que iGARAGE (así iGARAGE
+// acepta los temas que le envía). Usa las mismas variables de entorno de firma que app/.
+def ksPath = System.getenv('GARAGEOS_KEYSTORE')
+
+android {
+    namespace 'com.garageos.temas'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.igarage.studio'
+        minSdk 21          // WebView moderno (la tablet del carro es Android 11)
+        targetSdk 34
+        versionCode 6
+        versionName '1.5'
+    }
+
+    signingConfigs {
+        if (ksPath) {
+            release {
+                storeFile file(ksPath)
+                storePassword System.getenv('GARAGEOS_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('GARAGEOS_KEY_ALIAS')
+                keyPassword System.getenv('GARAGEOS_KEY_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ksPath) signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    dependenciesInfo {
+        includeInApk false
+        includeInBundle false
+    }
+
+    applicationVariants.configureEach { variant ->
+        variant.outputs.configureEach { outputFileName = "iGarageStudio-${variant.versionName}.apk" }
+    }
+}

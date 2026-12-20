@@ -1,0 +1,218 @@
+{
+  "garageos_theme": 1,
+  "name": "iX3 · Panoramic 02",
+  "author": "DBP",
+  "accent": "#479DFF",
+  "mapBehindWidgets": true,
+  "dark": {
+    "base": "#060912",
+    "glass": "#F51A3063",
+    "glassEdge": "#785590FA",
+    "pill": "#FF03060D",
+    "pillEdge": "#503578BF",
+    "pillIcon": "#E1ECFF",
+    "soft": "#342481FF",
+    "tile": "#0B1935",
+    "track": "#274364",
+    "rail": "#07162B",
+    "railEdge": "#224F86",
+    "grain": 0,
+    "glows": [],
+    "beam": {
+      "on": false
+    },
+    "line": {
+      "on": false
+    },
+    "background": {
+      "type": "color"
+    }
+  },
+  "light": {
+    "base": "#E1ECFA",
+    "glass": "#F4ECF5FF",
+    "glassEdge": "#6193B3DE",
+    "pill": "#EDF7FF",
+    "pillEdge": "#503578BF",
+    "pillIcon": "#09284C",
+    "soft": "#250068FF",
+    "tile": "#D3E6FF",
+    "track": "#B2C8E5",
+    "rail": "#D4E9FF",
+    "railEdge": "#224F86",
+    "grain": 0,
+    "glows": [],
+    "beam": {
+      "on": false
+    },
+    "line": {
+      "on": true,
+      "from": "#0166FF",
+      "to": "#56DDFF",
+      "alpha": 0.85
+    },
+    "background": {
+      "type": "gradient",
+      "colors": [
+        "#C4DFFF",
+        "#F3F9FF"
+      ],
+      "angle": 140
+    }
+  },
+  "font": {
+    "family": "sans",
+    "weight": 500,
+    "scale": 1
+  },
+  "icons": {
+    "style": "plain"
+  },
+  "anim": {
+    "enter": "fade",
+    "ms": 240
+  },
+  "shadow": {
+    "on": true,
+    "color": "#000814",
+    "alpha": 0.4,
+    "blur": 9,
+    "x": 0,
+    "y": 3
+  },
+  "boxes": [
+    {
+      "id": "map",
+      "x": 0.3333333333333333,
+      "y": 0.0,
+      "w": 0.6666666666666666,
+      "h": 0.875,
+      "shape": "round",
+      "r": 0,
+      "glass": 0.96
+    },
+    {
+      "id": "music",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.3333333333333333,
+      "h": 0.375,
+      "shape": "custom",
+      "r": 9,
+      "glass": 0.96,
+      "pathRadius": 0.035,
+      "path": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0.956,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 0.044,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "ids": [
+        "vehicle",
+        "weather",
+        "clock",
+        "youtube"
+      ],
+      "mode": "tabs",
+      "x": 0.0,
+      "y": 0.375,
+      "w": 0.3333333333333333,
+      "h": 0.5,
+      "shape": "custom",
+      "r": 9,
+      "glass": 0.96,
+      "pathRadius": 0.035,
+      "path": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0.956,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 0.044,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "id": "dock",
+      "x": 0.0,
+      "y": 0.875,
+      "w": 1.0,
+      "h": 0.125,
+      "shape": "round",
+      "r": 9,
+      "glass": 0.96
+    }
+  ],
+  "boxesPortrait": [
+    {
+      "id": "map",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 0.5,
+      "shape": "round",
+      "r": 9,
+      "glass": 0.96
+    },
+    {
+      "id": "music",
+      "x": 0.0,
+      "y": 0.5,
+      "w": 1.0,
+      "h": 0.16666666666666666,
+      "shape": "round",
+      "r": 9,
+      "glass": 0.96
+    },
+    {
+      "ids": [
+        "vehicle",
+        "weather",
+        "clock",
+        "youtube"
+      ],
+      "mode": "tabs",
+      "x": 0.0,
+      "y": 0.6666666666666666,
+      "w": 1.0,
+      "h": 0.25,
+      "shape": "round",
+      "r": 9,
+      "glass": 0.96
+    },
+    {
+      "id": "dock",
+      "x": 0.0,
+      "y": 0.9166666666666666,
+      "w": 1.0,
+      "h": 0.08333333333333333,
+      "shape": "round",
+      "r": 9,
+      "glass": 0.96
+    }
+  ],
+  "compactMapCards": true
+}
