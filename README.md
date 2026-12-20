@@ -1,2 +1,40 @@
-# garage-os-releases
-Versiones públicas (APK) de Garage OS. El código fuente vive en un repositorio privado.
+# Garage OS — Versiones
+
+Launcher para la pantalla del carro (Android). Este repositorio es el punto público de descarga: aquí se publican los APK de cada versión. El código fuente vive en un repositorio privado.
+
+## ✨ Qué trae
+
+- **Garage OS**: inicio, mapa, música, video, vehículo y OBD, y asistente de voz Xiaozhi.
+- **Temas incluidos**: Aurora, Cobalto, Faro, Carbono, Premium Cards, Sport Cockpit, Mirage, Panorama y Tema propio. Sin licencias ni compras.
+- **Garage Link**: app del celular que transmite su pantalla a Garage OS por la red local.
+- **Garage Temas**: app aparte para diseñar el «Tema propio» y enviarlo a Garage OS.
+
+## 📥 Instalación
+
+1. Descarga el APK de la última versión desde la sección **Releases** de este repositorio.
+2. Instálalo en la pantalla del carro (Android pedirá permitir la instalación desde el navegador o el gestor de archivos).
+3. Garage Link se instala en el celular, con el APK `link` de la misma versión.
+
+Es una versión cerrada y de uso personal: no se publica en tiendas ni en una página web. Descarga Garage OS solo desde este GitHub.
+
+## 📋 Compatibilidad
+
+Dispositivo principal: Xiaomi Pad 5 (2560×1600, Android 11). La interfaz se adapta a otras pantallas: 16:10, 16:9, 1024×600 y vertical.
+
+## 🔄 Actualizaciones
+
+La app consulta el archivo [`update.json`](update.json) de este repositorio para saber si hay una versión nueva: trae el número de versión, las notas del cambio y el enlace directo al APK.
+
+## ❓ Preguntas frecuentes
+
+- **¿Dónde descargo Garage OS?** Solo desde los Releases de este repositorio.
+- **¿Está en Play Store?** No. Es de uso personal y se instala con el APK.
+- **¿Los temas cuestan?** No, todos los temas vienen incluidos.
+
+## 🔒 Privacidad
+
+Ver [PRIVACY.md](PRIVACY.md).
+
+## 📄 Licencia y créditos
+
+Garage OS está basado en [StradaOS](https://github.com/lordnordic-debug/StradaOS), un proyecto con licencia GPL-3.0. Si algún día se distribuye, hay que cumplir la GPL (entregar el código fuente correspondiente).
