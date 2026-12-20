@@ -1,13 +1,13 @@
-# Garage OS — Versiones
+# iGarage
 
 Launcher para la pantalla del carro (Android). Este repositorio es el punto público de descarga: aquí se publican los APK de cada versión. El código fuente vive en un repositorio privado.
 
 ## ✨ Qué trae
 
-- **Garage OS**: inicio, mapa, música, video, vehículo y OBD, y asistente de voz Xiaozhi.
+- **iGarage**: inicio, mapa, música, video, vehículo y OBD, y asistente de voz Xiaozhi.
 - **Temas incluidos**: Aurora, Cobalto, Faro, Carbono, Premium Cards, Sport Cockpit, Mirage, Panorama y Tema propio. Sin licencias ni compras.
-- **Garage Link**: app del celular que transmite su pantalla a Garage OS por la red local.
-- **Garage Temas**: app aparte para diseñar el «Tema propio» y enviarlo a Garage OS.
+- **Garage Link**: app del celular que transmite su pantalla a iGarage por la red local.
+- **Garage Temas**: app aparte para diseñar el «Tema propio» y enviarlo a iGarage.
 
 ## 📥 Instalación
 
@@ -15,7 +15,7 @@ Launcher para la pantalla del carro (Android). Este repositorio es el punto púb
 2. Instálalo en la pantalla del carro (Android pedirá permitir la instalación desde el navegador o el gestor de archivos).
 3. Garage Link se instala en el celular, con el APK `link` de la misma versión.
 
-Es una versión cerrada y de uso personal: no se publica en tiendas ni en una página web. Descarga Garage OS solo desde este GitHub.
+Es una versión cerrada y de uso personal: no se publica en tiendas ni en una página web. Descarga iGarage solo desde este GitHub.
 
 ## 📋 Compatibilidad
 
@@ -27,7 +27,7 @@ La app consulta el archivo [`update.json`](update.json) de este repositorio para
 
 ## ❓ Preguntas frecuentes
 
-- **¿Dónde descargo Garage OS?** Solo desde los Releases de este repositorio.
+- **¿Dónde descargo iGarage?** Solo desde los Releases de este repositorio.
 - **¿Está en Play Store?** No. Es de uso personal y se instala con el APK.
 - **¿Los temas cuestan?** No, todos los temas vienen incluidos.
 
@@ -37,4 +37,4 @@ Ver [PRIVACY.md](PRIVACY.md).
 
 ## 📄 Licencia y créditos
 
-Garage OS está basado en [StradaOS](https://github.com/lordnordic-debug/StradaOS), un proyecto con licencia GPL-3.0. Si algún día se distribuye, hay que cumplir la GPL (entregar el código fuente correspondiente).
+iGarage está basado en [StradaOS](https://github.com/lordnordic-debug/StradaOS), un proyecto con licencia GPL-3.0. Si algún día se distribuye, hay que cumplir la GPL (entregar el código fuente correspondiente).
