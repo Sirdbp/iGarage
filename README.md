@@ -2,6 +2,20 @@
   <img src="igarage-logo.gif" alt="iGARAGE" width="640">
 </p>
 
+<p align="center"><strong>Tu carro, con pantalla inteligente</strong></p>
+
+<p align="center">
+  <a href="https://github.com/Sirdbp/iGarage/releases"><img src="https://img.shields.io/github/v/release/Sirdbp/iGarage?label=versi%C3%B3n&color=e34c26" alt="Versión"></a>
+  <a href="https://github.com/Sirdbp/iGarage/releases"><img src="https://img.shields.io/github/downloads/Sirdbp/iGarage/total?label=descargas&color=e34c26" alt="Descargas"></a>
+  <img src="https://img.shields.io/badge/Android-11%2B-3ddc84?logo=android&logoColor=white" alt="Android 11+">
+  <img src="https://img.shields.io/badge/licencia-GPL--3.0-orange" alt="Licencia GPL-3.0">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sirdbp/iGarage/releases"><img src="https://img.shields.io/badge/Descargar_en-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Descargar en GitHub"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Sirdbp/iGarage"><img src="https://img.shields.io/badge/Obtener_en-Obtainium-6c3fd4?style=for-the-badge" alt="Obtener en Obtainium"></a>
+</p>
+
 # iGARAGE
 
 Launcher para la pantalla del carro (Android). Este repositorio es el punto público de descarga: aquí se publican los APK de cada versión. El código fuente vive en un repositorio privado.
